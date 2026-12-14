@@ -1,0 +1,47 @@
+# --- Secrets (NFR4) ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# --- Virtual env (uv) ---
+.venv/
+# NOTE: uv.lock is intentionally committed (reproducible builds)
+
+# --- Tooling caches ---
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# --- Model weights / large artifacts (never commit) ---
+*.gguf
+*.safetensors
+*.bin
+/models/
+
+# --- Load test output (k6) ---
+k6-results/
+
+# --- Terraform (v0.2) ---
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+
+# --- Editors / OS ---
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
